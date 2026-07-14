@@ -7,12 +7,12 @@ const projects = [
     tools: ['Figma', 'Wireframe', 'Product Management'],
     color: 'from-orange-500 to-red-500',
     link: 'https://www.figma.com/design/Vx8ijN8rlLOyweknkDMeGE/Untitled?node-id=0-1&t=bVlF7SoMtblOSUzc-1',
-    image: 'logo_ezy.png',
+    image: 'pic/logo_ezy.png',
     images: [
-      '10.png',
-      '12.png',
-      '13.png',
-      '14.png'
+      'pic/10.png',
+      'pic/12.png',
+      'pic/13.png',
+      'pic/14.png'
     ],
     extra: `EzyDine เป็นแพลตฟอร์มสำหรับบริหารจัดการร้านอาหารที่ช่วยอำนวยความสะดวกทั้งลูกค้าและพนักงานร้านอาหาร โดยรองรับการจองคิว สั่งอาหาร จัดการโต๊ะ และชำระเงินผ่านแอปพลิเคชัน ระบบแบ่งการทำงานออกเป็น 2 ส่วนหลัก ตามประเภทของผู้ใช้งาน
 
@@ -40,7 +40,7 @@ const projects = [
     tools: ['Figma', 'Wireframe', 'User flow', 'System Architecture'],
     color: 'from-cyan-500 to-blue-600',
     link: 'https://www.figma.com/design/BoMwMUZvf29znGSyNIm7k0/Project-MediCheck?t=TP9LbysseJbvGd0Z-1',
-    image: 'logo_med.png',
+    image: 'pic/logo_med.png',
     images: Array.from({ length: 13 }, (_, i) => `Project_medicheck/${i + 1}.svg`),
     extra: `แพลตฟอร์มบริหารจัดการการนัดหมายทางการแพทย์ที่ถูกออกแบบมาเพื่อความสะดวกสบายของทั้งฝั่งผู้ใช้บริการและผู้ให้บริการทางสาธารณสุข โดยระบบถูกแบ่งการทำงานออกเป็น 4 ส่วนหลัก ตามประเภทของผู้ใช้งาน:
 
@@ -60,10 +60,10 @@ const projects = [
     tools: ['Figma', 'Prototype', 'Mobile UI', 'Ionic', 'Vue.js'],
     color: 'from-fuchsia-500 to-violet-600',
     link: 'https://www.figma.com/design/fUJhi0bfcsbm1yQNUn4HL6/Project-PaiKanThoe?t=sOxCPOe9mFcAYqbS-1',
-    image: 'logo_pai.png',
+    image: 'pic/logo_pai.png',
     images: [
-      '20.png',
-      '21.png'
+      'pic/20.png',
+      'pic/21.png'
     ],
     extra: `PaiKanThoe (ไปกันเธอ) เป็นเว็บแอปพลิเคชันสำหรับรวบรวมและแนะนำสถานที่ท่องเที่ยวเชิงธรรมชาติและกิจกรรมกลางแจ้งในประเทศไทย เพื่ออำนวยความสะดวกให้ผู้ใช้งานสามารถค้นหาข้อมูล วางแผนการเดินทาง และแบ่งปันประสบการณ์ผ่านแพลตฟอร์มเดียว โดยระบบแบ่งการทำงานออกเป็น 2 ส่วนหลัก ตามประเภทของผู้ใช้งาน ดังนี้
 
@@ -91,9 +91,9 @@ const projects = [
     tools: ['Figma', 'Visual design'],
     color: 'from-amber-500 to-orange-500',
     link: 'https://www.figma.com/design/vcjnnz8I1EPtSXvcEJy19Y/HowToApp?node-id=0-1&t=s1g8wT3VkU05zhgK-1',
-    image: 'logo_how.png',
+    image: 'pic/logo_how.png',
     images: [
-      '31.png', '32.png', '33.png', '34.png', '35.png', '36.png', '37.png', '38.png', '39.png'
+      'pic/31.png', 'pic/32.png', 'pic/33.png', 'pic/34.png', 'pic/35.png', 'pic/36.png', 'pic/37.png', 'pic/38.png', 'pic/39.png'
     ],
     extra: `HowToApp เป็นแพลตฟอร์มโซเชียลมีเดียบนอุปกรณ์เคลื่อนที่ (Mobile Application) ที่ถูกออกแบบมาสำหรับการแบ่งปัน เรียนรู้ และพูดคุยเกี่ยวกับขั้นตอนวิธีการทำสิ่งต่างๆ (How-To Guides) โดยเฉพาะ ระบบแบ่งรูปแบบการนำเสนอเนื้อหาออกเป็น 3 รูปแบบหลัก เพื่อตอบสนองความชอบและพฤติกรรมของผู้ใช้ที่หลากหลาย:
 
