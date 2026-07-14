@@ -43,8 +43,7 @@
     </style>
     <script>
       const storedTheme = localStorage.getItem('theme');
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      const initialDark = storedTheme === 'dark' || (!storedTheme && prefersDark);
+      const initialDark = storedTheme === 'dark';
       if (initialDark) document.documentElement.classList.add('dark');
 
       function updateThemeButton() {
@@ -117,7 +116,7 @@
                    I am eager to gain hands-on industry experience, collaborate with multidisciplinary teams, and continue improving my skills in both web development.
               </p>
         
-              <a href="เรซูเม่%20นางสาวพิมอัปสร%20แพน.pdf" download="เรซูเม่ นางสาวพิมอัปสร แพน.pdf" class="rounded-2xl bg-purple-600 px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-purple-300/30 transition hover:bg-purple-700">Download CV</a>
+              <a href="เรซูเม่%20นางสาวพิมอัปสร%20แพน.pdf" download="เรซูเม่ นางสาวพิมอัปสร แพน.pdf" class="inline-block mt-4 rounded-2xl bg-purple-600 px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-purple-300/30 transition hover:bg-purple-700">Download CV</a>
             </div>
             <div class="grid gap-6">
               <div class="relative overflow-hidden rounded-[2.5rem] bg-slate-100 p-3 shadow-xl shadow-purple-200/30 ring-1 ring-purple-100">
