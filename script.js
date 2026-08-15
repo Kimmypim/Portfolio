@@ -146,6 +146,38 @@ function renderProjects() {
   });
 }
 
+function formatExtraContent(text) {
+  if (!text) return '';
+
+  const blocks = text.trim().split(/\n\s*\n/);
+
+  return blocks.map(block => {
+    const lines = block.split('\n').map(line => line.trim()).filter(Boolean);
+    if (!lines.length) return '';
+
+    const bulletIndex = lines.findIndex(line => /^[-*]\s+/.test(line));
+    if (bulletIndex >= 0) {
+      const beforeBullet = lines.slice(0, bulletIndex);
+      const bulletLines = lines.slice(bulletIndex);
+
+      const html = [];
+      if (beforeBullet.length > 0) {
+        html.push(`<p class="leading-8 text-slate-600 dark:text-slate-300">${beforeBullet.join('<br>')}</p>`);
+      }
+
+      html.push(`
+        <ul class="list-disc space-y-2 pl-6 leading-8 text-slate-600 dark:text-slate-300">
+          ${bulletLines.map(line => `<li>${line.replace(/^[-*]\s+/, '')}</li>`).join('')}
+        </ul>
+      `);
+
+      return html.join('');
+    }
+
+    return `<p class="leading-8 text-slate-600 dark:text-slate-300">${lines.join('<br>')}</p>`;
+  }).join('');
+}
+
 function renderProjectDetail() {
   const detailRoot = document.getElementById('project-detail-root');
   if (!detailRoot) return;
@@ -180,7 +212,7 @@ function renderProjectDetail() {
       </div>`
     : '';
 
-  const extraParagraphs = project.extra.split('\n\n').map(para => `<p class="leading-8">${para}</p>`).join('');
+  const extraParagraphs = formatExtraContent(project.extra);
 
   const qrCodeHtml = project.id === 'project-medicheck' ? `
         <div class="flex flex-col items-center justify-center">
